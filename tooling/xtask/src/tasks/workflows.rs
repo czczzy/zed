@@ -8,13 +8,17 @@ mod after_release;
 mod autofix_pr;
 mod bump_patch_version;
 mod cherry_pick;
+mod community_champion_auto_labeler;
 mod compare_perf;
+mod congrats;
 mod danger;
 mod extension_bump;
 mod extension_release;
 mod extension_tests;
 mod extension_workflow_rollout;
 mod extensions;
+mod first_contribution_labeler;
+mod good_first_issue_notifier;
 mod nix_build;
 mod release_nightly;
 mod run_bundling;
@@ -131,8 +135,12 @@ pub fn run_workflows(_: GenerateWorkflowArgs) -> Result<()> {
         WorkflowFile::zed(autofix_pr::autofix_pr),
         WorkflowFile::zed(bump_patch_version::bump_patch_version),
         WorkflowFile::zed(cherry_pick::cherry_pick),
+        WorkflowFile::zed(community_champion_auto_labeler::community_champion_auto_labeler),
         WorkflowFile::zed(compare_perf::compare_perf),
+        WorkflowFile::zed(congrats::congrats),
         WorkflowFile::zed(danger::danger),
+        WorkflowFile::zed(first_contribution_labeler::first_contribution_labeler),
+        WorkflowFile::zed(good_first_issue_notifier::good_first_issue_notifier),
         WorkflowFile::zed(extension_bump::extension_bump),
         WorkflowFile::zed(extension_release::extension_release),
         WorkflowFile::zed(extension_tests::extension_tests),
