@@ -1,5 +1,4 @@
 {
   "name": "Zed",
-  "install": "script/linux && cargo fetch --locked",
-  "terminals": []
+  "install": "script/linux && cargo fetch --locked"
 }
